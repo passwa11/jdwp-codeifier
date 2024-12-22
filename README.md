@@ -45,6 +45,9 @@ python jdwp-codeifier.py -t 172.17.0.3 -p 8000 -m command -c 'touch /tmp/success
 ![img.png](README/img.png)
 
 ### 代码执行
+
+（高版本JDK不适用）
+
 动态代码执行是通过new javax.script.ScriptEngineManager().getEngineByName("js").eval()实现的，所以语法上是JS代码，但依然可以调用Java方法
 
 执行系统命令并回显：
@@ -57,6 +60,8 @@ python jdwp-codeifier.py -t 172.17.0.3 -p 8000 -m code -c 'new java.util.Scanner
 通过JS代码还可以动态定义类，加载外部类，插入内存马等等... 各位就自己发挥了
 
 ## 反弹Java内存Shell
+
+（高版本JDK不适用）
 
 https://l3yx.github.io/2023/12/03/%E9%80%9A%E8%BF%87JDWP%E6%BC%8F%E6%B4%9E%E6%B3%A8%E5%85%A5%E4%B8%8D%E4%B8%80%E6%A0%B7%E7%9A%84%E5%86%85%E5%AD%98%E9%A9%AC/#%E5%8F%8D%E5%90%91%E5%86%85%E5%AD%98Shell
 
